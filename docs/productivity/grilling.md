@@ -79,7 +79,7 @@ This is a real bug, still unfixed, and users report it across [harnesses](https:
 - Later rounds ask things the first round could not have asked.
 - It goes and looks facts up (reading files, dispatching a sub-agent) rather than asking you something it could have found out.
 - Research running in the background does not stall the round; only the questions that depend on it wait.
-- It stops at the end and asks you to confirm the understanding is shared, instead of starting work.
+- It checks every fact needed for the decisions before asking you to confirm a shared understanding. It waits for that confirmation before starting work.
 - Question count stays high while round count stays low.
 
 ## Where it fits

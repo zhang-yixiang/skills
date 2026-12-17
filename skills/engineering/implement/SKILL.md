@@ -3,7 +3,7 @@ name: implement
 description: Implement a bounded piece of work from a request, spec, or ticket, validate it, and complete local delivery. Also supports a worker inside implement-spec.
 ---
 
-Implement the agreed observable behavior within the requested scope. If given a ticket reference, retrieve it using the configured tracker and state its title; ask only if the reference remains ambiguous. A direct request does not need an issue tracker.
+Implement the agreed observable behavior within the requested scope. If given a ticket reference, use the configured tracker to read the ticket and its associated spec, if any. State the ticket title before starting. Use the spec for context and keep the work scoped to the ticket. Ask only if the reference remains ambiguous. A direct request does not need an issue tracker.
 
 Read applicable repository guidance and use existing owners and contracts. Use `$tdd` for behavior that benefits from a reproducible regression or test-first loop, at appropriate public boundaries. Do not add tests that merely restate an implementation or invent product scope.
 

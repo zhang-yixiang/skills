@@ -83,7 +83,7 @@ There is no canonical answer, and the reported differences are large. Users repo
 
 - The first thing it does in an empty directory is interview you about why you want this, rather than produce a lesson.
 - `RESOURCES.md` fills up before the lessons do, and each lesson names one primary source worth reading yourself.
-- Claims in a lesson carry links out. A lesson with no citations is the skill teaching from memory.
+- Each cited URL was opened during the current session, even if it was already listed in `RESOURCES.md`.
 - A lesson takes one sitting and leaves you able to do one thing you couldn't before.
 - Opening a fresh session in the folder and saying "next lesson" continues the course instead of restarting it.
 - `learning-records/` grows, and lessons stop re-teaching what you have already demonstrated.

@@ -5,6 +5,8 @@ description: Compact the current conversation into a handoff document for anothe
 
 Write a handoff document summarising the current conversation so a fresh agent can continue the work. Save to the temporary directory of the user's OS (`$TMPDIR`, else `/tmp`; `%TEMP%` on Windows) - not the current workspace.
 
+Start the document with the date and time of writing. Tell the next agent that the recorded state may be stale and to recheck branches, PRs, issues and other changing facts before acting on them.
+
 Include a "suggested skills" section in the document, naming the `$skill-name` invocations the next agent should use.
 
 Do not duplicate content already captured in other artifacts (specs, plans, ADRs, issues, commits, diffs). Reference them by path or URL instead.

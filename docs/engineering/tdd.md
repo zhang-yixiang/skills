@@ -15,7 +15,7 @@ No. Reuse agreed boundaries. Explain what a newly proposed boundary catches and 
 Assert observable behavior and stable interfaces, not private state, copied algorithms, or incidental DOM structure.
 
 **Does a green test prove the behavior is protected?**
-Only if its assertion observes that behavior. For a bug, establish the relevant failure first; when forcing a red by mutation, verify that the mutation actually landed.
+Only if its assertion observes that behavior. A mock can make a test pass by returning a value or raising an error the real dependency never would. Check the mock against a recorded response, the dependency's docs or types, or a contract test. For a bug, establish the relevant failure first; when forcing a red by mutation, verify that the mutation actually landed.
 
 ## It's working if
 

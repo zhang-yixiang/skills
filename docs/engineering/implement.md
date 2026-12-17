@@ -4,7 +4,7 @@ Implement one agreed task, validate its observable behavior, obtain independent 
 
 ## When to reach for it
 
-Use directly for a bounded task, or as a worker under implement-spec. Invocation can be automatic when the request fits.
+Use directly for a bounded task, or as a worker under implement-spec. Invocation can be automatic when the request fits. For a ticket, the agent also reads its associated spec when available. The ticket defines the scope. A direct request needs no tracker.
 
 ## Common questions
 

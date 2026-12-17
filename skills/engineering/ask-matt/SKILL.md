@@ -9,7 +9,7 @@ Before describing another skill's behavior or recommending a step be skipped, re
 
 ## Local delivery
 
-- **One bounded task:** `$implement` handles implementation, relevant validation, independent review, and a scoped local commit by default, unless the user asks to leave changes uncommitted.
+- **One bounded task:** `$implement` handles implementation, relevant validation, independent review, and a scoped local commit by default, unless the user asks to leave changes uncommitted. For a single ticket, it reads the ticket and its associated spec, if any.
 - **An agreed multi-task plan with dependencies:** `$implement-spec` coordinates independent work and owns local integration and final review.
 - **Existing tracker tickets or a parent Issue with children:** `$implement-spec` reads the configured tracker and the existing graph directly. No external personal adapter is required. After `$to-tickets`, continue to `$implement-spec` when the user has requested delivery; planning alone is not authorization to implement.
 
